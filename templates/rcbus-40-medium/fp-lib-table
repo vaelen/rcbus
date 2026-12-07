@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "rcbus") (type "KiCad") (uri "${KIPRJMOD}/rcbus.pretty") (options "") (descr ""))
+)
