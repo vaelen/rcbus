@@ -86,7 +86,7 @@
 					(type none)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -2.54 180)
 				(length 7.62)
 				(name "A15"
@@ -104,7 +104,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -5.08 180)
 				(length 7.62)
 				(name "A14"
@@ -122,7 +122,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -7.62 180)
 				(length 7.62)
 				(name "A13"
@@ -140,7 +140,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -10.16 180)
 				(length 7.62)
 				(name "A12"
@@ -158,7 +158,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -12.7 180)
 				(length 7.62)
 				(name "A11"
@@ -176,7 +176,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -15.24 180)
 				(length 7.62)
 				(name "A10"
@@ -194,7 +194,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -17.78 180)
 				(length 7.62)
 				(name "A9"
@@ -212,7 +212,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -20.32 180)
 				(length 7.62)
 				(name "A8"
@@ -230,7 +230,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -22.86 180)
 				(length 7.62)
 				(name "A7"
@@ -248,7 +248,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -25.4 180)
 				(length 7.62)
 				(name "A6"
@@ -266,7 +266,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -27.94 180)
 				(length 7.62)
 				(name "A5"
@@ -284,7 +284,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -30.48 180)
 				(length 7.62)
 				(name "A4"
@@ -302,7 +302,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -33.02 180)
 				(length 7.62)
 				(name "A3"
@@ -320,7 +320,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -35.56 180)
 				(length 7.62)
 				(name "A2"
@@ -338,7 +338,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -38.1 180)
 				(length 7.62)
 				(name "A1"
@@ -356,7 +356,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -40.64 180)
 				(length 7.62)
 				(name "A0"
@@ -374,7 +374,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin power_out line
 				(at 12.7 -43.18 180)
 				(length 7.62)
 				(name "GND"
@@ -392,7 +392,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin power_out line
 				(at 12.7 -45.72 180)
 				(length 7.62)
 				(name "5V"
@@ -410,7 +410,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -48.26 180)
 				(length 7.62)
 				(name "~{M1}"
@@ -428,7 +428,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -50.8 180)
 				(length 7.62)
 				(name "~{RESET}"
@@ -446,7 +446,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -53.34 180)
 				(length 7.62)
 				(name "CLK"
@@ -482,7 +482,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -58.42 180)
 				(length 7.62)
 				(name "~{MREQ}"
@@ -500,7 +500,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -60.96 180)
 				(length 7.62)
 				(name "~{WR}"
@@ -518,7 +518,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -63.5 180)
 				(length 7.62)
 				(name "~{RD}"
@@ -536,7 +536,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -66.04 180)
 				(length 7.62)
 				(name "~{IORQ}"
@@ -554,7 +554,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 12.7 -68.58 180)
 				(length 7.62)
 				(name "D0"
@@ -572,7 +572,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 12.7 -71.12 180)
 				(length 7.62)
 				(name "D1"
@@ -590,7 +590,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 12.7 -73.66 180)
 				(length 7.62)
 				(name "D2"
@@ -608,7 +608,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 12.7 -76.2 180)
 				(length 7.62)
 				(name "D3"
@@ -626,7 +626,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 12.7 -78.74 180)
 				(length 7.62)
 				(name "D4"
@@ -644,7 +644,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 12.7 -81.28 180)
 				(length 7.62)
 				(name "D5"
@@ -662,7 +662,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 12.7 -83.82 180)
 				(length 7.62)
 				(name "D6"
@@ -680,7 +680,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 12.7 -86.36 180)
 				(length 7.62)
 				(name "D7"
@@ -698,7 +698,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 12.7 -88.9 180)
 				(length 7.62)
 				(name "TX"
@@ -716,7 +716,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 12.7 -91.44 180)
 				(length 7.62)
 				(name "RX"
@@ -752,7 +752,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 12.7 -96.52 180)
 				(length 7.62)
 				(name "~{REQ16}"
@@ -770,7 +770,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 12.7 -99.06 180)
 				(length 7.62)
 				(name "~{RET16}"
@@ -788,7 +788,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 12.7 -101.6 180)
 				(length 7.62)
 				(name "USER"
@@ -806,7 +806,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -2.54 0)
 				(length 7.62)
 				(name "A31"
@@ -824,7 +824,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -5.08 0)
 				(length 7.62)
 				(name "A30"
@@ -842,7 +842,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -7.62 0)
 				(length 7.62)
 				(name "A29"
@@ -860,7 +860,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -10.16 0)
 				(length 7.62)
 				(name "A28"
@@ -878,7 +878,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -12.7 0)
 				(length 7.62)
 				(name "A27"
@@ -896,7 +896,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -15.24 0)
 				(length 7.62)
 				(name "A26"
@@ -914,7 +914,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -17.78 0)
 				(length 7.62)
 				(name "A25"
@@ -932,7 +932,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -20.32 0)
 				(length 7.62)
 				(name "A24"
@@ -950,7 +950,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -22.86 0)
 				(length 7.62)
 				(name "A23"
@@ -968,7 +968,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -25.4 0)
 				(length 7.62)
 				(name "A22"
@@ -986,7 +986,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -27.94 0)
 				(length 7.62)
 				(name "A21"
@@ -1004,7 +1004,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -30.48 0)
 				(length 7.62)
 				(name "A20"
@@ -1022,7 +1022,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -33.02 0)
 				(length 7.62)
 				(name "A19"
@@ -1040,7 +1040,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -35.56 0)
 				(length 7.62)
 				(name "A18"
@@ -1058,7 +1058,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -38.1 0)
 				(length 7.62)
 				(name "A17"
@@ -1076,7 +1076,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -40.64 0)
 				(length 7.62)
 				(name "A16"
@@ -1094,7 +1094,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin power_out line
 				(at -20.32 -43.18 0)
 				(length 7.62)
 				(name "GND"
@@ -1112,7 +1112,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin power_out line
 				(at -20.32 -45.72 0)
 				(length 7.62)
 				(name "5V"
@@ -1130,7 +1130,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -48.26 0)
 				(length 7.62)
 				(name "~{RFSH}"
@@ -1148,7 +1148,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -20.32 -50.8 0)
 				(length 7.62)
 				(name "PAGE"
@@ -1166,7 +1166,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -53.34 0)
 				(length 7.62)
 				(name "CLK2"
@@ -1184,7 +1184,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -55.88 0)
 				(length 7.62)
 				(name "~{BUSAK}"
@@ -1202,7 +1202,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -58.42 0)
 				(length 7.62)
 				(name "~{HALT}"
@@ -1274,7 +1274,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at -20.32 -68.58 0)
 				(length 7.62)
 				(name "D8"
@@ -1292,7 +1292,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at -20.32 -71.12 0)
 				(length 7.62)
 				(name "D9"
@@ -1310,7 +1310,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at -20.32 -73.66 0)
 				(length 7.62)
 				(name "D10"
@@ -1328,7 +1328,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at -20.32 -76.2 0)
 				(length 7.62)
 				(name "D11"
@@ -1346,7 +1346,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at -20.32 -78.74 0)
 				(length 7.62)
 				(name "D12"
@@ -1364,7 +1364,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at -20.32 -81.28 0)
 				(length 7.62)
 				(name "D13"
@@ -1382,7 +1382,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at -20.32 -83.82 0)
 				(length 7.62)
 				(name "D14"
@@ -1400,7 +1400,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at -20.32 -86.36 0)
 				(length 7.62)
 				(name "D15"
@@ -1418,7 +1418,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -20.32 -88.9 0)
 				(length 7.62)
 				(name "TX2"
@@ -1436,7 +1436,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -20.32 -91.44 0)
 				(length 7.62)
 				(name "RX2"
@@ -1472,7 +1472,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -96.52 0)
 				(length 7.62)
 				(name "FC0"
@@ -1490,7 +1490,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -99.06 0)
 				(length 7.62)
 				(name "FC1"
@@ -1508,7 +1508,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -101.6 0)
 				(length 7.62)
 				(name "FC2"
@@ -1613,7 +1613,7 @@
 					(type none)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -2.54 180)
 				(length 7.62)
 				(name "A15"
@@ -1631,7 +1631,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -5.08 180)
 				(length 7.62)
 				(name "A14"
@@ -1649,7 +1649,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -7.62 180)
 				(length 7.62)
 				(name "A13"
@@ -1667,7 +1667,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -10.16 180)
 				(length 7.62)
 				(name "A12"
@@ -1685,7 +1685,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -12.7 180)
 				(length 7.62)
 				(name "A11"
@@ -1703,7 +1703,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -15.24 180)
 				(length 7.62)
 				(name "A10"
@@ -1721,7 +1721,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -17.78 180)
 				(length 7.62)
 				(name "A9"
@@ -1739,7 +1739,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -20.32 180)
 				(length 7.62)
 				(name "A8"
@@ -1757,7 +1757,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -22.86 180)
 				(length 7.62)
 				(name "A7"
@@ -1775,7 +1775,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -25.4 180)
 				(length 7.62)
 				(name "A6"
@@ -1793,7 +1793,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -27.94 180)
 				(length 7.62)
 				(name "A5"
@@ -1811,7 +1811,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -30.48 180)
 				(length 7.62)
 				(name "A4"
@@ -1829,7 +1829,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -33.02 180)
 				(length 7.62)
 				(name "A3"
@@ -1847,7 +1847,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -35.56 180)
 				(length 7.62)
 				(name "A2"
@@ -1865,7 +1865,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -38.1 180)
 				(length 7.62)
 				(name "A1"
@@ -1883,7 +1883,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -40.64 180)
 				(length 7.62)
 				(name "A0"
@@ -1901,7 +1901,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin power_out line
 				(at 12.7 -43.18 180)
 				(length 7.62)
 				(name "GND"
@@ -1919,7 +1919,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin power_out line
 				(at 12.7 -45.72 180)
 				(length 7.62)
 				(name "+5V"
@@ -1937,7 +1937,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -48.26 180)
 				(length 7.62)
 				(name "~{M1}"
@@ -1955,7 +1955,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -50.8 180)
 				(length 7.62)
 				(name "~{RESET}"
@@ -1973,7 +1973,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -53.34 180)
 				(length 7.62)
 				(name "CLOCK"
@@ -2009,7 +2009,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -58.42 180)
 				(length 7.62)
 				(name "~{MREQ}"
@@ -2027,7 +2027,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -60.96 180)
 				(length 7.62)
 				(name "~{WR}"
@@ -2045,7 +2045,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -63.5 180)
 				(length 7.62)
 				(name "~{RD}"
@@ -2063,7 +2063,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -66.04 180)
 				(length 7.62)
 				(name "~{IORQ}"
@@ -2081,7 +2081,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 12.7 -68.58 180)
 				(length 7.62)
 				(name "D0"
@@ -2099,7 +2099,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 12.7 -71.12 180)
 				(length 7.62)
 				(name "D1"
@@ -2117,7 +2117,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 12.7 -73.66 180)
 				(length 7.62)
 				(name "D2"
@@ -2135,7 +2135,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 12.7 -76.2 180)
 				(length 7.62)
 				(name "D3"
@@ -2153,7 +2153,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 12.7 -78.74 180)
 				(length 7.62)
 				(name "D4"
@@ -2171,7 +2171,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 12.7 -81.28 180)
 				(length 7.62)
 				(name "D5"
@@ -2189,7 +2189,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 12.7 -83.82 180)
 				(length 7.62)
 				(name "D6"
@@ -2207,7 +2207,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 12.7 -86.36 180)
 				(length 7.62)
 				(name "D7"
@@ -2225,7 +2225,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 12.7 -88.9 180)
 				(length 7.62)
 				(name "TX"
@@ -2243,7 +2243,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 12.7 -91.44 180)
 				(length 7.62)
 				(name "RX"
@@ -2261,7 +2261,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 12.7 -93.98 180)
 				(length 7.62)
 				(name "p37"
@@ -2279,7 +2279,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 12.7 -96.52 180)
 				(length 7.62)
 				(name "p38"
@@ -2297,7 +2297,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 12.7 -99.06 180)
 				(length 7.62)
 				(name "p39"
@@ -2315,7 +2315,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 12.7 -101.6 180)
 				(length 7.62)
 				(name "p40"
@@ -2333,7 +2333,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -20.32 -2.54 0)
 				(length 7.62)
 				(name "p41"
@@ -2351,7 +2351,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -20.32 -5.08 0)
 				(length 7.62)
 				(name "p42"
@@ -2369,7 +2369,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -20.32 -7.62 0)
 				(length 7.62)
 				(name "p43"
@@ -2387,7 +2387,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -20.32 -10.16 0)
 				(length 7.62)
 				(name "p44"
@@ -2405,7 +2405,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -20.32 -12.7 0)
 				(length 7.62)
 				(name "p45"
@@ -2423,7 +2423,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -20.32 -15.24 0)
 				(length 7.62)
 				(name "p46"
@@ -2441,7 +2441,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -20.32 -17.78 0)
 				(length 7.62)
 				(name "p47"
@@ -2459,7 +2459,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -20.32 -20.32 0)
 				(length 7.62)
 				(name "p48"
@@ -2477,7 +2477,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -22.86 0)
 				(length 7.62)
 				(name "A23"
@@ -2495,7 +2495,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -25.4 0)
 				(length 7.62)
 				(name "A22"
@@ -2513,7 +2513,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -27.94 0)
 				(length 7.62)
 				(name "A21"
@@ -2531,7 +2531,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -30.48 0)
 				(length 7.62)
 				(name "A20"
@@ -2549,7 +2549,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -33.02 0)
 				(length 7.62)
 				(name "A19"
@@ -2567,7 +2567,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -35.56 0)
 				(length 7.62)
 				(name "A18"
@@ -2585,7 +2585,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -38.1 0)
 				(length 7.62)
 				(name "A17"
@@ -2603,7 +2603,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -40.64 0)
 				(length 7.62)
 				(name "A16"
@@ -2621,7 +2621,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin power_out line
 				(at -20.32 -43.18 0)
 				(length 7.62)
 				(name "GND"
@@ -2639,7 +2639,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin power_out line
 				(at -20.32 -45.72 0)
 				(length 7.62)
 				(name "+5V"
@@ -2657,7 +2657,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -48.26 0)
 				(length 7.62)
 				(name "~{RFSH}"
@@ -2675,7 +2675,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -20.32 -50.8 0)
 				(length 7.62)
 				(name "PAGE"
@@ -2693,7 +2693,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -53.34 0)
 				(length 7.62)
 				(name "CLOCK2"
@@ -2711,7 +2711,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -55.88 0)
 				(length 7.62)
 				(name "~{BUSAK}"
@@ -2729,7 +2729,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -58.42 0)
 				(length 7.62)
 				(name "~{HALT}"
@@ -2801,7 +2801,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at -20.32 -68.58 0)
 				(length 7.62)
 				(name "D8"
@@ -2819,7 +2819,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at -20.32 -71.12 0)
 				(length 7.62)
 				(name "D9"
@@ -2837,7 +2837,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at -20.32 -73.66 0)
 				(length 7.62)
 				(name "D10"
@@ -2855,7 +2855,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at -20.32 -76.2 0)
 				(length 7.62)
 				(name "D11"
@@ -2873,7 +2873,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at -20.32 -78.74 0)
 				(length 7.62)
 				(name "D12"
@@ -2891,7 +2891,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at -20.32 -81.28 0)
 				(length 7.62)
 				(name "D13"
@@ -2909,7 +2909,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at -20.32 -83.82 0)
 				(length 7.62)
 				(name "D14"
@@ -2927,7 +2927,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at -20.32 -86.36 0)
 				(length 7.62)
 				(name "D15"
@@ -2945,7 +2945,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -20.32 -88.9 0)
 				(length 7.62)
 				(name "TX2"
@@ -2963,7 +2963,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -20.32 -91.44 0)
 				(length 7.62)
 				(name "RX2"
@@ -2981,7 +2981,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -20.32 -93.98 0)
 				(length 7.62)
 				(name "p77"
@@ -2999,7 +2999,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -20.32 -96.52 0)
 				(length 7.62)
 				(name "p78"
@@ -3017,7 +3017,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -20.32 -99.06 0)
 				(length 7.62)
 				(name "p79"
@@ -3035,7 +3035,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -20.32 -101.6 0)
 				(length 7.62)
 				(name "p80"
@@ -3140,7 +3140,7 @@
 					(type none)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -2.54 180)
 				(length 7.62)
 				(name "A15"
@@ -3158,7 +3158,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -5.08 180)
 				(length 7.62)
 				(name "A14"
@@ -3176,7 +3176,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -7.62 180)
 				(length 7.62)
 				(name "A13"
@@ -3194,7 +3194,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -10.16 180)
 				(length 7.62)
 				(name "A12"
@@ -3212,7 +3212,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -12.7 180)
 				(length 7.62)
 				(name "A11"
@@ -3230,7 +3230,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -15.24 180)
 				(length 7.62)
 				(name "A10"
@@ -3248,7 +3248,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -17.78 180)
 				(length 7.62)
 				(name "A9"
@@ -3266,7 +3266,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -20.32 180)
 				(length 7.62)
 				(name "A8"
@@ -3284,7 +3284,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -22.86 180)
 				(length 7.62)
 				(name "A7"
@@ -3302,7 +3302,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -25.4 180)
 				(length 7.62)
 				(name "A6"
@@ -3320,7 +3320,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -27.94 180)
 				(length 7.62)
 				(name "A5"
@@ -3338,7 +3338,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -30.48 180)
 				(length 7.62)
 				(name "A4"
@@ -3356,7 +3356,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -33.02 180)
 				(length 7.62)
 				(name "A3"
@@ -3374,7 +3374,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -35.56 180)
 				(length 7.62)
 				(name "A2"
@@ -3392,7 +3392,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -38.1 180)
 				(length 7.62)
 				(name "A1"
@@ -3410,7 +3410,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -40.64 180)
 				(length 7.62)
 				(name "A0"
@@ -3428,7 +3428,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin power_out line
 				(at 12.7 -43.18 180)
 				(length 7.62)
 				(name "GND"
@@ -3446,7 +3446,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin power_out line
 				(at 12.7 -45.72 180)
 				(length 7.62)
 				(name "+5V"
@@ -3464,7 +3464,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -48.26 180)
 				(length 7.62)
 				(name "~{M1}"
@@ -3482,7 +3482,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -50.8 180)
 				(length 7.62)
 				(name "~{RESET}"
@@ -3500,7 +3500,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -53.34 180)
 				(length 7.62)
 				(name "CLOCK"
@@ -3536,7 +3536,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -58.42 180)
 				(length 7.62)
 				(name "~{MREQ}"
@@ -3554,7 +3554,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -60.96 180)
 				(length 7.62)
 				(name "~{WR}"
@@ -3572,7 +3572,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -63.5 180)
 				(length 7.62)
 				(name "~{RD}"
@@ -3590,7 +3590,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -66.04 180)
 				(length 7.62)
 				(name "~{IORQ}"
@@ -3608,7 +3608,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 12.7 -68.58 180)
 				(length 7.62)
 				(name "D0"
@@ -3626,7 +3626,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 12.7 -71.12 180)
 				(length 7.62)
 				(name "D1"
@@ -3644,7 +3644,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 12.7 -73.66 180)
 				(length 7.62)
 				(name "D2"
@@ -3662,7 +3662,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 12.7 -76.2 180)
 				(length 7.62)
 				(name "D3"
@@ -3680,7 +3680,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 12.7 -78.74 180)
 				(length 7.62)
 				(name "D4"
@@ -3698,7 +3698,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 12.7 -81.28 180)
 				(length 7.62)
 				(name "D5"
@@ -3716,7 +3716,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 12.7 -83.82 180)
 				(length 7.62)
 				(name "D6"
@@ -3734,7 +3734,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 12.7 -86.36 180)
 				(length 7.62)
 				(name "D7"
@@ -3752,7 +3752,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 12.7 -88.9 180)
 				(length 7.62)
 				(name "TX"
@@ -3770,7 +3770,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 12.7 -91.44 180)
 				(length 7.62)
 				(name "RX"
@@ -3788,7 +3788,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 12.7 -93.98 180)
 				(length 7.62)
 				(name "p37"
@@ -3806,7 +3806,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 12.7 -96.52 180)
 				(length 7.62)
 				(name "p38"
@@ -3824,7 +3824,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 12.7 -99.06 180)
 				(length 7.62)
 				(name "p39"
@@ -3842,7 +3842,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 12.7 -101.6 180)
 				(length 7.62)
 				(name "p40"
@@ -3947,7 +3947,7 @@
 					(type none)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -2.54 180)
 				(length 7.62)
 				(name "A15"
@@ -3965,7 +3965,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -5.08 180)
 				(length 7.62)
 				(name "A14"
@@ -3983,7 +3983,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -7.62 180)
 				(length 7.62)
 				(name "A13"
@@ -4001,7 +4001,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -10.16 180)
 				(length 7.62)
 				(name "A12"
@@ -4019,7 +4019,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -12.7 180)
 				(length 7.62)
 				(name "A11"
@@ -4037,7 +4037,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -15.24 180)
 				(length 7.62)
 				(name "A10"
@@ -4055,7 +4055,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -17.78 180)
 				(length 7.62)
 				(name "A9"
@@ -4073,7 +4073,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -20.32 180)
 				(length 7.62)
 				(name "A8"
@@ -4091,7 +4091,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -22.86 180)
 				(length 7.62)
 				(name "A7"
@@ -4109,7 +4109,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -25.4 180)
 				(length 7.62)
 				(name "A6"
@@ -4127,7 +4127,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -27.94 180)
 				(length 7.62)
 				(name "A5"
@@ -4145,7 +4145,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -30.48 180)
 				(length 7.62)
 				(name "A4"
@@ -4163,7 +4163,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -33.02 180)
 				(length 7.62)
 				(name "A3"
@@ -4181,7 +4181,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -35.56 180)
 				(length 7.62)
 				(name "A2"
@@ -4199,7 +4199,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -38.1 180)
 				(length 7.62)
 				(name "A1"
@@ -4217,7 +4217,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -40.64 180)
 				(length 7.62)
 				(name "A0"
@@ -4235,7 +4235,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin power_out line
 				(at 12.7 -43.18 180)
 				(length 7.62)
 				(name "GND"
@@ -4253,7 +4253,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin power_out line
 				(at 12.7 -45.72 180)
 				(length 7.62)
 				(name "+5V"
@@ -4271,7 +4271,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -48.26 180)
 				(length 7.62)
 				(name "~{M1}"
@@ -4289,7 +4289,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -50.8 180)
 				(length 7.62)
 				(name "~{RESET}"
@@ -4307,7 +4307,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -53.34 180)
 				(length 7.62)
 				(name "CLOCK"
@@ -4343,7 +4343,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -58.42 180)
 				(length 7.62)
 				(name "~{MREQ}"
@@ -4361,7 +4361,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -60.96 180)
 				(length 7.62)
 				(name "~{WR}"
@@ -4379,7 +4379,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -63.5 180)
 				(length 7.62)
 				(name "~{RD}"
@@ -4397,7 +4397,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -66.04 180)
 				(length 7.62)
 				(name "~{IORQ}"
@@ -4415,7 +4415,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 12.7 -68.58 180)
 				(length 7.62)
 				(name "D0"
@@ -4433,7 +4433,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 12.7 -71.12 180)
 				(length 7.62)
 				(name "D1"
@@ -4451,7 +4451,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 12.7 -73.66 180)
 				(length 7.62)
 				(name "D2"
@@ -4469,7 +4469,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 12.7 -76.2 180)
 				(length 7.62)
 				(name "D3"
@@ -4487,7 +4487,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 12.7 -78.74 180)
 				(length 7.62)
 				(name "D4"
@@ -4505,7 +4505,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 12.7 -81.28 180)
 				(length 7.62)
 				(name "D5"
@@ -4523,7 +4523,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 12.7 -83.82 180)
 				(length 7.62)
 				(name "D6"
@@ -4541,7 +4541,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 12.7 -86.36 180)
 				(length 7.62)
 				(name "D7"
@@ -4559,7 +4559,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 12.7 -88.9 180)
 				(length 7.62)
 				(name "TX"
@@ -4577,7 +4577,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 12.7 -91.44 180)
 				(length 7.62)
 				(name "RX"
@@ -4613,7 +4613,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 12.7 -96.52 180)
 				(length 7.62)
 				(name "IEI"
@@ -4631,7 +4631,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 12.7 -99.06 180)
 				(length 7.62)
 				(name "IEO"
@@ -4649,7 +4649,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 12.7 -101.6 180)
 				(length 7.62)
 				(name "USR4"
@@ -4754,7 +4754,7 @@
 					(type none)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -2.54 180)
 				(length 7.62)
 				(name "A15"
@@ -4772,7 +4772,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -5.08 180)
 				(length 7.62)
 				(name "A14"
@@ -4790,7 +4790,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -7.62 180)
 				(length 7.62)
 				(name "A13"
@@ -4808,7 +4808,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -10.16 180)
 				(length 7.62)
 				(name "A12"
@@ -4826,7 +4826,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -12.7 180)
 				(length 7.62)
 				(name "A11"
@@ -4844,7 +4844,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -15.24 180)
 				(length 7.62)
 				(name "A10"
@@ -4862,7 +4862,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -17.78 180)
 				(length 7.62)
 				(name "A9"
@@ -4880,7 +4880,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -20.32 180)
 				(length 7.62)
 				(name "A8"
@@ -4898,7 +4898,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -22.86 180)
 				(length 7.62)
 				(name "A7"
@@ -4916,7 +4916,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -25.4 180)
 				(length 7.62)
 				(name "A6"
@@ -4934,7 +4934,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -27.94 180)
 				(length 7.62)
 				(name "A5"
@@ -4952,7 +4952,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -30.48 180)
 				(length 7.62)
 				(name "A4"
@@ -4970,7 +4970,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -33.02 180)
 				(length 7.62)
 				(name "A3"
@@ -4988,7 +4988,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -35.56 180)
 				(length 7.62)
 				(name "A2"
@@ -5006,7 +5006,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -38.1 180)
 				(length 7.62)
 				(name "A1"
@@ -5024,7 +5024,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -40.64 180)
 				(length 7.62)
 				(name "A0"
@@ -5042,7 +5042,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin power_out line
 				(at 12.7 -43.18 180)
 				(length 7.62)
 				(name "GND"
@@ -5060,7 +5060,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin power_out line
 				(at 12.7 -45.72 180)
 				(length 7.62)
 				(name "+5V"
@@ -5078,7 +5078,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -48.26 180)
 				(length 7.62)
 				(name "~{M1}"
@@ -5096,7 +5096,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -50.8 180)
 				(length 7.62)
 				(name "~{RESET}"
@@ -5114,7 +5114,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -53.34 180)
 				(length 7.62)
 				(name "CLOCK"
@@ -5150,7 +5150,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -58.42 180)
 				(length 7.62)
 				(name "~{MREQ}"
@@ -5168,7 +5168,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -60.96 180)
 				(length 7.62)
 				(name "~{WR}"
@@ -5186,7 +5186,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -63.5 180)
 				(length 7.62)
 				(name "~{RD}"
@@ -5204,7 +5204,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -66.04 180)
 				(length 7.62)
 				(name "~{IORQ}"
@@ -5222,7 +5222,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 12.7 -68.58 180)
 				(length 7.62)
 				(name "D0"
@@ -5240,7 +5240,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 12.7 -71.12 180)
 				(length 7.62)
 				(name "D1"
@@ -5258,7 +5258,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 12.7 -73.66 180)
 				(length 7.62)
 				(name "D2"
@@ -5276,7 +5276,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 12.7 -76.2 180)
 				(length 7.62)
 				(name "D3"
@@ -5294,7 +5294,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 12.7 -78.74 180)
 				(length 7.62)
 				(name "D4"
@@ -5312,7 +5312,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 12.7 -81.28 180)
 				(length 7.62)
 				(name "D5"
@@ -5330,7 +5330,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 12.7 -83.82 180)
 				(length 7.62)
 				(name "D6"
@@ -5348,7 +5348,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 12.7 -86.36 180)
 				(length 7.62)
 				(name "D7"
@@ -5366,7 +5366,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 12.7 -88.9 180)
 				(length 7.62)
 				(name "TX"
@@ -5384,7 +5384,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 12.7 -91.44 180)
 				(length 7.62)
 				(name "RX"
@@ -5420,7 +5420,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 12.7 -96.52 180)
 				(length 7.62)
 				(name "IEI"
@@ -5438,7 +5438,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 12.7 -99.06 180)
 				(length 7.62)
 				(name "IEO"
@@ -5456,7 +5456,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 12.7 -101.6 180)
 				(length 7.62)
 				(name "USR4"
@@ -5474,7 +5474,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -20.32 -2.54 0)
 				(length 7.62)
 				(name "p41"
@@ -5492,7 +5492,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -20.32 -5.08 0)
 				(length 7.62)
 				(name "~{BAI}"
@@ -5510,7 +5510,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -20.32 -7.62 0)
 				(length 7.62)
 				(name "~{BAO}"
@@ -5528,7 +5528,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -20.32 -10.16 0)
 				(length 7.62)
 				(name "p44"
@@ -5546,7 +5546,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -20.32 -12.7 0)
 				(length 7.62)
 				(name "p45"
@@ -5564,7 +5564,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -20.32 -15.24 0)
 				(length 7.62)
 				(name "p46"
@@ -5582,7 +5582,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -20.32 -17.78 0)
 				(length 7.62)
 				(name "p47"
@@ -5600,7 +5600,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -20.32 -20.32 0)
 				(length 7.62)
 				(name "p48"
@@ -5618,7 +5618,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -22.86 0)
 				(length 7.62)
 				(name "A23"
@@ -5636,7 +5636,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -25.4 0)
 				(length 7.62)
 				(name "A22"
@@ -5654,7 +5654,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -27.94 0)
 				(length 7.62)
 				(name "A21"
@@ -5672,7 +5672,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -30.48 0)
 				(length 7.62)
 				(name "A20"
@@ -5690,7 +5690,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -33.02 0)
 				(length 7.62)
 				(name "A19"
@@ -5708,7 +5708,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -35.56 0)
 				(length 7.62)
 				(name "A18"
@@ -5726,7 +5726,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -38.1 0)
 				(length 7.62)
 				(name "A17"
@@ -5744,7 +5744,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -40.64 0)
 				(length 7.62)
 				(name "A16"
@@ -5762,7 +5762,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin power_out line
 				(at -20.32 -43.18 0)
 				(length 7.62)
 				(name "GND"
@@ -5780,7 +5780,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin power_out line
 				(at -20.32 -45.72 0)
 				(length 7.62)
 				(name "+5V"
@@ -5798,7 +5798,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -48.26 0)
 				(length 7.62)
 				(name "~{RFSH}"
@@ -5816,7 +5816,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -20.32 -50.8 0)
 				(length 7.62)
 				(name "PAGE"
@@ -5834,7 +5834,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -53.34 0)
 				(length 7.62)
 				(name "CLOCK2"
@@ -5852,7 +5852,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -55.88 0)
 				(length 7.62)
 				(name "~{BUSAK}"
@@ -5870,7 +5870,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -58.42 0)
 				(length 7.62)
 				(name "~{HALT}"
@@ -5942,7 +5942,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at -20.32 -68.58 0)
 				(length 7.62)
 				(name "D8"
@@ -5960,7 +5960,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at -20.32 -71.12 0)
 				(length 7.62)
 				(name "D9"
@@ -5978,7 +5978,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at -20.32 -73.66 0)
 				(length 7.62)
 				(name "D10"
@@ -5996,7 +5996,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at -20.32 -76.2 0)
 				(length 7.62)
 				(name "D11"
@@ -6014,7 +6014,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at -20.32 -78.74 0)
 				(length 7.62)
 				(name "D12"
@@ -6032,7 +6032,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at -20.32 -81.28 0)
 				(length 7.62)
 				(name "D13"
@@ -6050,7 +6050,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at -20.32 -83.82 0)
 				(length 7.62)
 				(name "D14"
@@ -6068,7 +6068,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at -20.32 -86.36 0)
 				(length 7.62)
 				(name "D15"
@@ -6086,7 +6086,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -20.32 -88.9 0)
 				(length 7.62)
 				(name "TX2"
@@ -6104,7 +6104,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -20.32 -91.44 0)
 				(length 7.62)
 				(name "RX2"
@@ -6140,7 +6140,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -20.32 -96.52 0)
 				(length 7.62)
 				(name "p78"
@@ -6158,7 +6158,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -20.32 -99.06 0)
 				(length 7.62)
 				(name "p79"
@@ -6176,7 +6176,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -20.32 -101.6 0)
 				(length 7.62)
 				(name "USR8"
@@ -6281,7 +6281,7 @@
 					(type none)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -2.54 180)
 				(length 7.62)
 				(name "A15"
@@ -6299,7 +6299,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -5.08 180)
 				(length 7.62)
 				(name "A14"
@@ -6317,7 +6317,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -7.62 180)
 				(length 7.62)
 				(name "A13"
@@ -6335,7 +6335,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -10.16 180)
 				(length 7.62)
 				(name "A12"
@@ -6353,7 +6353,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -12.7 180)
 				(length 7.62)
 				(name "A11"
@@ -6371,7 +6371,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -15.24 180)
 				(length 7.62)
 				(name "A10"
@@ -6389,7 +6389,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -17.78 180)
 				(length 7.62)
 				(name "A9"
@@ -6407,7 +6407,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -20.32 180)
 				(length 7.62)
 				(name "A8"
@@ -6425,7 +6425,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -22.86 180)
 				(length 7.62)
 				(name "A7"
@@ -6443,7 +6443,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -25.4 180)
 				(length 7.62)
 				(name "A6"
@@ -6461,7 +6461,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -27.94 180)
 				(length 7.62)
 				(name "A5"
@@ -6479,7 +6479,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -30.48 180)
 				(length 7.62)
 				(name "A4"
@@ -6497,7 +6497,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -33.02 180)
 				(length 7.62)
 				(name "A3"
@@ -6515,7 +6515,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -35.56 180)
 				(length 7.62)
 				(name "A2"
@@ -6533,7 +6533,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -38.1 180)
 				(length 7.62)
 				(name "A1"
@@ -6551,7 +6551,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -40.64 180)
 				(length 7.62)
 				(name "A0"
@@ -6569,7 +6569,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin power_out line
 				(at 12.7 -43.18 180)
 				(length 7.62)
 				(name "GND"
@@ -6587,7 +6587,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin power_out line
 				(at 12.7 -45.72 180)
 				(length 7.62)
 				(name "+5V"
@@ -6605,7 +6605,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -48.26 180)
 				(length 7.62)
 				(name "~{M1}"
@@ -6623,7 +6623,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -50.8 180)
 				(length 7.62)
 				(name "~{RESET}"
@@ -6641,7 +6641,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -53.34 180)
 				(length 7.62)
 				(name "CLOCK"
@@ -6677,7 +6677,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -58.42 180)
 				(length 7.62)
 				(name "~{MREQ}"
@@ -6695,7 +6695,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -60.96 180)
 				(length 7.62)
 				(name "~{WR}"
@@ -6713,7 +6713,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -63.5 180)
 				(length 7.62)
 				(name "~{RD}"
@@ -6731,7 +6731,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -66.04 180)
 				(length 7.62)
 				(name "~{IORQ}"
@@ -6749,7 +6749,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 12.7 -68.58 180)
 				(length 7.62)
 				(name "D0"
@@ -6767,7 +6767,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 12.7 -71.12 180)
 				(length 7.62)
 				(name "D1"
@@ -6785,7 +6785,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 12.7 -73.66 180)
 				(length 7.62)
 				(name "D2"
@@ -6803,7 +6803,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 12.7 -76.2 180)
 				(length 7.62)
 				(name "D3"
@@ -6821,7 +6821,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 12.7 -78.74 180)
 				(length 7.62)
 				(name "D4"
@@ -6839,7 +6839,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 12.7 -81.28 180)
 				(length 7.62)
 				(name "D5"
@@ -6857,7 +6857,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 12.7 -83.82 180)
 				(length 7.62)
 				(name "D6"
@@ -6875,7 +6875,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 12.7 -86.36 180)
 				(length 7.62)
 				(name "D7"
@@ -6893,7 +6893,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 12.7 -88.9 180)
 				(length 7.62)
 				(name "TX"
@@ -6911,7 +6911,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 12.7 -91.44 180)
 				(length 7.62)
 				(name "RX"
@@ -6947,7 +6947,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -96.52 180)
 				(length 7.62)
 				(name "E"
@@ -6965,7 +6965,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 12.7 -99.06 180)
 				(length 7.62)
 				(name "R/~{W}"
@@ -6983,7 +6983,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 12.7 -101.6 180)
 				(length 7.62)
 				(name "USR4"
@@ -7001,7 +7001,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -20.32 -2.54 0)
 				(length 7.62)
 				(name "p41"
@@ -7019,7 +7019,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -20.32 -5.08 0)
 				(length 7.62)
 				(name "p42"
@@ -7037,7 +7037,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -20.32 -7.62 0)
 				(length 7.62)
 				(name "p43"
@@ -7055,7 +7055,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -20.32 -10.16 0)
 				(length 7.62)
 				(name "p44"
@@ -7073,7 +7073,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -20.32 -12.7 0)
 				(length 7.62)
 				(name "p45"
@@ -7091,7 +7091,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -20.32 -15.24 0)
 				(length 7.62)
 				(name "p46"
@@ -7109,7 +7109,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -20.32 -17.78 0)
 				(length 7.62)
 				(name "p47"
@@ -7127,7 +7127,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -20.32 -20.32 0)
 				(length 7.62)
 				(name "p48"
@@ -7145,7 +7145,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -22.86 0)
 				(length 7.62)
 				(name "A23"
@@ -7163,7 +7163,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -25.4 0)
 				(length 7.62)
 				(name "A22"
@@ -7181,7 +7181,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -27.94 0)
 				(length 7.62)
 				(name "A21"
@@ -7199,7 +7199,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -30.48 0)
 				(length 7.62)
 				(name "A20"
@@ -7217,7 +7217,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -33.02 0)
 				(length 7.62)
 				(name "A19"
@@ -7235,7 +7235,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -35.56 0)
 				(length 7.62)
 				(name "A18"
@@ -7253,7 +7253,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -38.1 0)
 				(length 7.62)
 				(name "A17"
@@ -7271,7 +7271,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -40.64 0)
 				(length 7.62)
 				(name "A16"
@@ -7289,7 +7289,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin power_out line
 				(at -20.32 -43.18 0)
 				(length 7.62)
 				(name "GND"
@@ -7307,7 +7307,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin power_out line
 				(at -20.32 -45.72 0)
 				(length 7.62)
 				(name "+5V"
@@ -7325,7 +7325,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -48.26 0)
 				(length 7.62)
 				(name "~{RFSH}"
@@ -7343,7 +7343,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -20.32 -50.8 0)
 				(length 7.62)
 				(name "PAGE"
@@ -7361,7 +7361,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -53.34 0)
 				(length 7.62)
 				(name "CLOCK2"
@@ -7379,7 +7379,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -55.88 0)
 				(length 7.62)
 				(name "~{BUSAK}"
@@ -7397,7 +7397,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at -20.32 -58.42 0)
 				(length 7.62)
 				(name "~{HALT}"
@@ -7469,7 +7469,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at -20.32 -68.58 0)
 				(length 7.62)
 				(name "D8"
@@ -7487,7 +7487,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at -20.32 -71.12 0)
 				(length 7.62)
 				(name "D9"
@@ -7505,7 +7505,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at -20.32 -73.66 0)
 				(length 7.62)
 				(name "D10"
@@ -7523,7 +7523,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at -20.32 -76.2 0)
 				(length 7.62)
 				(name "D11"
@@ -7541,7 +7541,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at -20.32 -78.74 0)
 				(length 7.62)
 				(name "D12"
@@ -7559,7 +7559,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at -20.32 -81.28 0)
 				(length 7.62)
 				(name "D13"
@@ -7577,7 +7577,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at -20.32 -83.82 0)
 				(length 7.62)
 				(name "D14"
@@ -7595,7 +7595,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at -20.32 -86.36 0)
 				(length 7.62)
 				(name "D15"
@@ -7613,7 +7613,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -20.32 -88.9 0)
 				(length 7.62)
 				(name "TX2"
@@ -7631,7 +7631,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -20.32 -91.44 0)
 				(length 7.62)
 				(name "RX2"
@@ -7649,7 +7649,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -20.32 -93.98 0)
 				(length 7.62)
 				(name "p77"
@@ -7667,7 +7667,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -20.32 -96.52 0)
 				(length 7.62)
 				(name "p78"
@@ -7685,7 +7685,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -20.32 -99.06 0)
 				(length 7.62)
 				(name "p79"
@@ -7703,7 +7703,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -20.32 -101.6 0)
 				(length 7.62)
 				(name "USR8"
