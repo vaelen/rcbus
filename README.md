@@ -17,13 +17,14 @@ templates/
 
 ### Symbols
 
-| Symbol     | Pins | Pin names for the processor-specific pins (37-48, 77-80)          |
-|------------|------|-------------------------------------------------------------------|
-| RCBus      | 80   | Generic backplane names: `p37`-`p48`, `p77`-`p80`                 |
-| RCBus-40   | 40   | Generic backplane names: `p37`-`p40`                              |
-| RCBus-Z80  | 80   | RCBus-Z80: `~{INT1}`, `IEI`, `IEO`, `~{BAI}`, `~{BAO}`, `~{INT2}` |
-| RCBus-68xx | 80   | RCBus-68xx: `~{FIRQ}`, `E`, `R/~{W}`                              |
-| RCBus-68k  | 80   | Non-standard extensions (A24-A31, FC0-FC2, etc.)                  |
+| Symbol       | Pins | Pin names for the processor-specific pins (37-48, 77-80)          |
+|--------------|------|-------------------------------------------------------------------|
+| RCBus        | 80   | Generic backplane names: `p37`-`p48`, `p77`-`p80`                 |
+| RCBus-40     | 40   | Generic backplane names: `p37`-`p40`                              |
+| RCBus-40-Z80 | 40   | RCBus-Z80: `~{INT1}`, `IEI`, `IEO`, `USR4`                        |
+| RCBus-Z80    | 80   | RCBus-Z80: `~{INT1}`, `IEI`, `IEO`, `~{BAI}`, `~{BAO}`, `~{INT2}` |
+| RCBus-68xx   | 80   | RCBus-68xx: `~{FIRQ}`, `E`, `R/~{W}`                              |
+| RCBus-68k    | 80   | Non-standard extensions (A24-A31, FC0-FC2, etc.)                  |
 
 Active-low signals use KiCad's overbar notation, e.g. `~{RESET}`.
 
