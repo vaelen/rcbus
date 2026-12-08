@@ -1123,7 +1123,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1 µF"
+		(property "Value" "1µF"
 			(at 178.054 69.596 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1175,10 +1175,6 @@
 		)
 		(instances
 			(project "16550-serial"
-				(path "/698f3ab5-86ba-4443-8e1f-7f843963ab1c/825d65b1-d17e-4a3c-9d85-f77cb4c103f7/289832eb-8e8e-44b2-88e0-7e8f4416c394"
-					(reference "C17")
-					(unit 1)
-				)
 				(path "/698f3ab5-86ba-4443-8e1f-7f843963ab1c/825d65b1-d17e-4a3c-9d85-f77cb4c103f7/6c6bb546-84aa-4a60-966d-934e7ff26eb3"
 					(reference "C12")
 					(unit 1)
@@ -1261,10 +1257,6 @@
 		)
 		(instances
 			(project "16550-serial"
-				(path "/698f3ab5-86ba-4443-8e1f-7f843963ab1c/825d65b1-d17e-4a3c-9d85-f77cb4c103f7/289832eb-8e8e-44b2-88e0-7e8f4416c394"
-					(reference "#PWR055")
-					(unit 1)
-				)
 				(path "/698f3ab5-86ba-4443-8e1f-7f843963ab1c/825d65b1-d17e-4a3c-9d85-f77cb4c103f7/6c6bb546-84aa-4a60-966d-934e7ff26eb3"
 					(reference "#PWR049")
 					(unit 1)
@@ -1299,7 +1291,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1 µF"
+		(property "Value" "1µF"
 			(at 123.19 66.0399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1351,10 +1343,6 @@
 		)
 		(instances
 			(project "16550-serial"
-				(path "/698f3ab5-86ba-4443-8e1f-7f843963ab1c/825d65b1-d17e-4a3c-9d85-f77cb4c103f7/289832eb-8e8e-44b2-88e0-7e8f4416c394"
-					(reference "C14")
-					(unit 1)
-				)
 				(path "/698f3ab5-86ba-4443-8e1f-7f843963ab1c/825d65b1-d17e-4a3c-9d85-f77cb4c103f7/6c6bb546-84aa-4a60-966d-934e7ff26eb3"
 					(reference "C9")
 					(unit 1)
@@ -1388,7 +1376,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1 µF"
+		(property "Value" "1µF"
 			(at 171.45 66.0399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1440,10 +1428,6 @@
 		)
 		(instances
 			(project "16550-serial"
-				(path "/698f3ab5-86ba-4443-8e1f-7f843963ab1c/825d65b1-d17e-4a3c-9d85-f77cb4c103f7/289832eb-8e8e-44b2-88e0-7e8f4416c394"
-					(reference "C16")
-					(unit 1)
-				)
 				(path "/698f3ab5-86ba-4443-8e1f-7f843963ab1c/825d65b1-d17e-4a3c-9d85-f77cb4c103f7/6c6bb546-84aa-4a60-966d-934e7ff26eb3"
 					(reference "C11")
 					(unit 1)
@@ -1526,10 +1510,6 @@
 		)
 		(instances
 			(project "16550-serial"
-				(path "/698f3ab5-86ba-4443-8e1f-7f843963ab1c/825d65b1-d17e-4a3c-9d85-f77cb4c103f7/289832eb-8e8e-44b2-88e0-7e8f4416c394"
-					(reference "#PWR052")
-					(unit 1)
-				)
 				(path "/698f3ab5-86ba-4443-8e1f-7f843963ab1c/825d65b1-d17e-4a3c-9d85-f77cb4c103f7/6c6bb546-84aa-4a60-966d-934e7ff26eb3"
 					(reference "#PWR046")
 					(unit 1)
@@ -1659,10 +1639,6 @@
 		)
 		(instances
 			(project "16550-serial"
-				(path "/698f3ab5-86ba-4443-8e1f-7f843963ab1c/825d65b1-d17e-4a3c-9d85-f77cb4c103f7/289832eb-8e8e-44b2-88e0-7e8f4416c394"
-					(reference "U6")
-					(unit 1)
-				)
 				(path "/698f3ab5-86ba-4443-8e1f-7f843963ab1c/825d65b1-d17e-4a3c-9d85-f77cb4c103f7/6c6bb546-84aa-4a60-966d-934e7ff26eb3"
 					(reference "U5")
 					(unit 1)
@@ -1746,10 +1722,6 @@
 		)
 		(instances
 			(project "16550-serial"
-				(path "/698f3ab5-86ba-4443-8e1f-7f843963ab1c/825d65b1-d17e-4a3c-9d85-f77cb4c103f7/289832eb-8e8e-44b2-88e0-7e8f4416c394"
-					(reference "#PWR056")
-					(unit 1)
-				)
 				(path "/698f3ab5-86ba-4443-8e1f-7f843963ab1c/825d65b1-d17e-4a3c-9d85-f77cb4c103f7/6c6bb546-84aa-4a60-966d-934e7ff26eb3"
 					(reference "#PWR050")
 					(unit 1)
@@ -1836,10 +1808,6 @@
 		)
 		(instances
 			(project "16550-serial"
-				(path "/698f3ab5-86ba-4443-8e1f-7f843963ab1c/825d65b1-d17e-4a3c-9d85-f77cb4c103f7/289832eb-8e8e-44b2-88e0-7e8f4416c394"
-					(reference "C15")
-					(unit 1)
-				)
 				(path "/698f3ab5-86ba-4443-8e1f-7f843963ab1c/825d65b1-d17e-4a3c-9d85-f77cb4c103f7/6c6bb546-84aa-4a60-966d-934e7ff26eb3"
 					(reference "C10")
 					(unit 1)
@@ -1922,10 +1890,6 @@
 		)
 		(instances
 			(project "16550-serial"
-				(path "/698f3ab5-86ba-4443-8e1f-7f843963ab1c/825d65b1-d17e-4a3c-9d85-f77cb4c103f7/289832eb-8e8e-44b2-88e0-7e8f4416c394"
-					(reference "#PWR054")
-					(unit 1)
-				)
 				(path "/698f3ab5-86ba-4443-8e1f-7f843963ab1c/825d65b1-d17e-4a3c-9d85-f77cb4c103f7/6c6bb546-84aa-4a60-966d-934e7ff26eb3"
 					(reference "#PWR048")
 					(unit 1)
@@ -2009,10 +1973,6 @@
 		)
 		(instances
 			(project "16550-serial"
-				(path "/698f3ab5-86ba-4443-8e1f-7f843963ab1c/825d65b1-d17e-4a3c-9d85-f77cb4c103f7/289832eb-8e8e-44b2-88e0-7e8f4416c394"
-					(reference "#PWR057")
-					(unit 1)
-				)
 				(path "/698f3ab5-86ba-4443-8e1f-7f843963ab1c/825d65b1-d17e-4a3c-9d85-f77cb4c103f7/6c6bb546-84aa-4a60-966d-934e7ff26eb3"
 					(reference "#PWR051")
 					(unit 1)
@@ -2046,7 +2006,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1 µF"
+		(property "Value" "1µF"
 			(at 178.308 75.946 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2098,10 +2058,6 @@
 		)
 		(instances
 			(project "16550-serial"
-				(path "/698f3ab5-86ba-4443-8e1f-7f843963ab1c/825d65b1-d17e-4a3c-9d85-f77cb4c103f7/289832eb-8e8e-44b2-88e0-7e8f4416c394"
-					(reference "C18")
-					(unit 1)
-				)
 				(path "/698f3ab5-86ba-4443-8e1f-7f843963ab1c/825d65b1-d17e-4a3c-9d85-f77cb4c103f7/6c6bb546-84aa-4a60-966d-934e7ff26eb3"
 					(reference "C13")
 					(unit 1)
@@ -2184,10 +2140,6 @@
 		)
 		(instances
 			(project "16550-serial"
-				(path "/698f3ab5-86ba-4443-8e1f-7f843963ab1c/825d65b1-d17e-4a3c-9d85-f77cb4c103f7/289832eb-8e8e-44b2-88e0-7e8f4416c394"
-					(reference "#PWR053")
-					(unit 1)
-				)
 				(path "/698f3ab5-86ba-4443-8e1f-7f843963ab1c/825d65b1-d17e-4a3c-9d85-f77cb4c103f7/6c6bb546-84aa-4a60-966d-934e7ff26eb3"
 					(reference "#PWR047")
 					(unit 1)

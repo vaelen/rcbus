@@ -525,7 +525,7 @@
       "idf": "",
       "netlist": "",
       "plot": "",
-      "specctra_dsn": "",
+      "specctra_dsn": "16550-serial.dsn",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -648,7 +648,7 @@
         "uuid": "698f3ab5-86ba-4443-8e1f-7f843963ab1c"
       }
     ],
-    "used_designators": "D1,C1-19,JP1,R1-6,U1-6,J1-6,SERIAL1,#FLG1-3,Y1,#PWR1-64,P1",
+    "used_designators": "D1,C1-19,JP1,R1-6,U1-6,J1-7,SERIAL1,#FLG1-3,Y1,#PWR1-64,P1",
     "variants": []
   },
   "sheets": [
@@ -666,7 +666,7 @@
     ],
     [
       "a27e58d2-13b9-448d-b57f-01883daa0200",
-      "COM Port"
+      "COM Port Header"
     ],
     [
       "77f74f45-5cec-40e6-a259-b65fdcc80cfe",
@@ -675,10 +675,6 @@
     [
       "6c6bb546-84aa-4a60-966d-934e7ff26eb3",
       "MAX232 RS-232 Transceiver 2"
-    ],
-    [
-      "289832eb-8e8e-44b2-88e0-7e8f4416c394",
-      "MAX232 RS-232 Transceiver 3"
     ]
   ],
   "text_variables": {},
