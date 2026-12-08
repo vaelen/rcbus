@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "16550-serial-max214")(type "KiCad")(uri "${KIPRJMOD}/16550-serial-max214.kicad_sym")(options "")(descr "Project-local symbols"))
+)
