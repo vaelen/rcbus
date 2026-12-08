@@ -1,0 +1,13 @@
+(version 1)
+
+# The bus connector overhangs the board edge by design.
+# Add other overhanging parts (right-angle headers, etc.) with || A.memberOfFootprint('Jn').
+(rule "Overhanging connector silkscreen"
+	(layer "?.Silkscreen")
+	(condition "B.Layer == 'Edge.Cuts' && A.memberOfFootprint('P1')")
+	(constraint silk_clearance (min -100mm)))
+
+# The bus connector's end pads sit slightly inside the 0.5 mm edge clearance by design.
+(rule "Bus connector edge pads"
+	(condition "A.memberOfFootprint('P1') && A.Type == 'Pad'")
+	(constraint edge_clearance (min 0.4mm)))
