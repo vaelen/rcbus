@@ -92,9 +92,10 @@
 		(layer "F.Cu")
 		(uuid "389246a6-696d-4ec8-9f8e-e33c7d19855f")
 		(at 103.475 90.9635)
-		(property "Reference" ""
+		(property "Reference" "H1"
 			(at 0 0 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "fba36438-44a5-4cb2-86bf-7cf61000ba52")
 			(effects
 				(font
@@ -102,7 +103,7 @@
 				)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "MountingHole_3.2mm"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "aeff1a5d-bcfd-4511-a286-c3be4a9ae845")
