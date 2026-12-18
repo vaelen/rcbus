@@ -1737,6 +1737,17 @@
 				)
 			)
 		)
+		(property "Sengoku Part #" "65KM-8MJG"
+			(at 30.48 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "23"
 			(uuid "9a1c86a5-b65e-4d59-b90e-91ce5754615b")
 		)

@@ -1642,6 +1642,17 @@
 				)
 			)
 		)
+		(property "Sengoku Part #" "EEHD-5FJW"
+			(at 40.64 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "434d4e6d-e47f-46bf-8a7d-aca6aaee6560")
 		)
@@ -2130,6 +2141,17 @@
 				)
 			)
 		)
+		(property "Sengoku Part #" "EEHD-5YZP"
+			(at 87.63 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e2b50f65-d6aa-4f24-978b-e55a3f0aacd3")
 		)
@@ -2211,6 +2233,17 @@
 			)
 		)
 		(property "LCSC Part #" "C55250700"
+			(at 73.66 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sengoku Part #" "EEHD-4XTU"
 			(at 73.66 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -2919,6 +2952,17 @@
 				)
 			)
 		)
+		(property "Sengoku Part #" "EEHD-5FJW"
+			(at 40.64 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3aea6186-4e36-442d-878e-c4e5d6841c5b")
 		)
@@ -3000,6 +3044,17 @@
 			)
 		)
 		(property "LCSC Part #" "C41417350"
+			(at 27.94 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sengoku Part #" "65MM-8MJH"
 			(at 27.94 67.31 0)
 			(hide yes)
 			(show_name no)
