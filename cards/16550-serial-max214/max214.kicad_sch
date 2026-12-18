@@ -1424,7 +1424,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "07277647-d592-4009-9d47-7bdba1a78dc8")
-		(property "Reference" "C16"
+		(property "Reference" "C6"
 			(at 153.67 66.0399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1488,7 +1488,7 @@
 		(instances
 			(project "16550-serial-max214"
 				(path "/698f3ab5-86ba-4443-8e1f-7f843963ab1c/825d65b1-d17e-4a3c-9d85-f77cb4c103f7/bf0af40e-5f47-420d-b0c2-9e268f37dc6c"
-					(reference "C16")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -1896,7 +1896,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "82815f4c-f7f7-48f6-a716-6fdcddddb927")
-		(property "Reference" "C18"
+		(property "Reference" "C7"
 			(at 98.552 103.124 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1960,7 +1960,7 @@
 		(instances
 			(project "16550-serial-max214"
 				(path "/698f3ab5-86ba-4443-8e1f-7f843963ab1c/825d65b1-d17e-4a3c-9d85-f77cb4c103f7/bf0af40e-5f47-420d-b0c2-9e268f37dc6c"
-					(reference "C18")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -2383,7 +2383,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b546fd30-81b7-4b0d-992b-a8d9e6b61b05")
-		(property "Reference" "C14"
+		(property "Reference" "C5"
 			(at 92.71 66.0399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2447,7 +2447,7 @@
 		(instances
 			(project "16550-serial-max214"
 				(path "/698f3ab5-86ba-4443-8e1f-7f843963ab1c/825d65b1-d17e-4a3c-9d85-f77cb4c103f7/bf0af40e-5f47-420d-b0c2-9e268f37dc6c"
-					(reference "C14")
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -2465,7 +2465,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b862b569-d4f3-4201-8610-a3021690f320")
-		(property "Reference" "C15"
+		(property "Reference" "C4"
 			(at 146.05 36.8299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2529,7 +2529,7 @@
 		(instances
 			(project "16550-serial-max214"
 				(path "/698f3ab5-86ba-4443-8e1f-7f843963ab1c/825d65b1-d17e-4a3c-9d85-f77cb4c103f7/bf0af40e-5f47-420d-b0c2-9e268f37dc6c"
-					(reference "C15")
+					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -2625,7 +2625,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d20e2376-5bfb-4e6f-8b7c-8e905510b6c9")
-		(property "Reference" "C17"
+		(property "Reference" "C8"
 			(at 147.574 101.854 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2689,7 +2689,7 @@
 		(instances
 			(project "16550-serial-max214"
 				(path "/698f3ab5-86ba-4443-8e1f-7f843963ab1c/825d65b1-d17e-4a3c-9d85-f77cb4c103f7/bf0af40e-5f47-420d-b0c2-9e268f37dc6c"
-					(reference "C17")
+					(reference "C8")
 					(unit 1)
 				)
 			)

@@ -564,7 +564,7 @@
 		(at 138 98 90)
 		(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
 		(tags "C Disc series Radial pin pitch 5.00mm diameter 5mm width 2.5mm Capacitor")
-		(property "Reference" "C19"
+		(property "Reference" "C9"
 			(at 0 -2 90)
 			(layer "F.SilkS")
 			(uuid "3374173c-6e11-4e72-aee7-f7be279e6209")
@@ -3965,7 +3965,7 @@
 		(at 160.5 119)
 		(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
 		(tags "C Disc series Radial pin pitch 5.00mm diameter 5mm width 2.5mm Capacitor")
-		(property "Reference" "C14"
+		(property "Reference" "C5"
 			(at -2.5 -1 0)
 			(layer "F.SilkS")
 			(uuid "0130d7b3-b93b-4065-b6d4-9c424c5f89ed")
@@ -4153,7 +4153,7 @@
 		(at 195 97 180)
 		(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
 		(tags "C Disc series Radial pin pitch 5.00mm diameter 5mm width 2.5mm Capacitor")
-		(property "Reference" "C17"
+		(property "Reference" "C8"
 			(at 7.5 0.5 0)
 			(layer "F.SilkS")
 			(uuid "4294f9b5-b9af-4136-8f15-01ee0e11534f")
@@ -4582,7 +4582,7 @@
 		(at 184.5 97 180)
 		(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
 		(tags "C Disc series Radial pin pitch 5.00mm diameter 5mm width 2.5mm Capacitor")
-		(property "Reference" "C15"
+		(property "Reference" "C4"
 			(at 7.5 1 0)
 			(layer "F.SilkS")
 			(uuid "7cbc29f8-3d15-4bd2-9fb3-dbdcad1df1cc")
@@ -14275,7 +14275,7 @@
 			)
 		)
 		(property ki_fp_filters "DIP*W7.62mm* SSOP?14* TSSOP?14*")
-		(path "/825d65b1-d17e-4a3c-9d85-f77cb4c103f7/91cc4f3d-b439-4faf-b3f5-a5dbb5ec0501")
+		(path "/825d65b1-d17e-4a3c-9d85-f77cb4c103f7/d079714a-de14-4a88-927f-adfc9e66d36f")
 		(sheetname "/16550 Serial Port/")
 		(sheetfile "16550_serial_port.kicad_sch")
 		(units
@@ -15095,14 +15095,14 @@
 			)
 		)
 	)
-	(footprint "Package_DIP:DIP-40_W15.24mm"
+	(footprint "Package_DIP:DIP-40_W15.24mm_Socket"
 		(layer "F.Cu")
 		(uuid "d2d4d945-e3be-4d8e-b9f8-041b2fb0c998")
 		(at 103.52 118.74 90)
-		(descr "40-lead though-hole mounted DIP package, row spacing 15.24mm (600 mils)")
-		(tags "THT DIP DIL PDIP 2.54mm 15.24mm 600mil")
+		(descr "40-lead though-hole mounted DIP package, row spacing 15.24mm (600 mils), Socket")
+		(tags "THT DIP DIL PDIP 2.54mm 15.24mm 600mil Socket")
 		(property "Reference" "U2"
-			(at 2.74 -2.52 90)
+			(at 7.62 -2.33 90)
 			(layer "F.SilkS")
 			(uuid "6f6c8192-f7bf-4b61-b093-ddf10b3a2a10")
 			(effects
@@ -15113,8 +15113,8 @@
 			)
 		)
 		(property "Value" "16550"
-			(at 11.74 -2.52 90)
-			(layer "F.SilkS")
+			(at 7.62 50.59 90)
+			(layer "F.Fab")
 			(uuid "39ff3573-ce51-4ac2-8102-d6622fe99e30")
 			(effects
 				(font
@@ -15142,6 +15142,18 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "package/DIP/legacy"
+			(at 0 0 90)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "ca18aef3-0463-465f-9ce7-3e314ca9803c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -15210,6 +15222,17 @@
 			(layer "F.SilkS")
 			(uuid "9da18c96-f4af-49f7-963a-90e3537bcd97")
 		)
+		(fp_rect
+			(start -1.33 -1.39)
+			(end 16.57 49.65)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "cdb5d381-f10b-4885-be62-bb0d4df7871d")
+		)
 		(fp_arc
 			(start 8.62 -1.33)
 			(mid 7.62 -0.33)
@@ -15222,8 +15245,8 @@
 			(uuid "19a110e6-c0c0-46ad-9167-43e6d60a0ec6")
 		)
 		(fp_rect
-			(start -1.05 -1.53)
-			(end 16.29 49.78)
+			(start -1.53 -1.59)
+			(end 16.77 49.84)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -15282,8 +15305,19 @@
 			(layer "F.Fab")
 			(uuid "f5abf9f7-99fd-4478-a0f0-6dbae5d67c89")
 		)
+		(fp_rect
+			(start -1.27 -1.33)
+			(end 16.51 49.59)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "379caaf2-011d-4c22-aa2a-6332221c792c")
+		)
 		(fp_text user "${REFERENCE}"
-			(at 7.62 24.13 0)
+			(at 7.62 24.13 180)
 			(layer "F.Fab")
 			(uuid "c161fefe-4eb7-43a5-af59-08d9252ccff3")
 			(effects
@@ -15741,7 +15775,7 @@
 			(uuid "cc6b6ea2-2d26-4b13-93c0-16dd21226244")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-40_W15.24mm.step"
+		(model "${KICAD10_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-40_W15.24mm_Socket.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -15759,7 +15793,7 @@
 		(at 195 119 180)
 		(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
 		(tags "C Disc series Radial pin pitch 5.00mm diameter 5mm width 2.5mm Capacitor")
-		(property "Reference" "C18"
+		(property "Reference" "C7"
 			(at 7.5 0.5 0)
 			(layer "F.SilkS")
 			(uuid "e89406dc-2b11-4c2a-9b3b-42236819dcf7")
@@ -15947,7 +15981,7 @@
 		(at 160.5 97)
 		(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
 		(tags "C Disc series Radial pin pitch 5.00mm diameter 5mm width 2.5mm Capacitor")
-		(property "Reference" "C16"
+		(property "Reference" "C6"
 			(at -2.5 -1 0)
 			(layer "F.SilkS")
 			(uuid "463f547a-f9d9-4b86-ad20-d362a175fbec")

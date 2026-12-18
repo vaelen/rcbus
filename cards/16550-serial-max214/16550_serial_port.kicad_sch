@@ -4403,7 +4403,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0d5d7a34-1465-4964-bd0c-a3a2c96a6510")
-		(property "Reference" "C19"
+		(property "Reference" "C9"
 			(at 22.86 59.6899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4467,7 +4467,7 @@
 		(instances
 			(project "16550-serial-max214"
 				(path "/698f3ab5-86ba-4443-8e1f-7f843963ab1c/825d65b1-d17e-4a3c-9d85-f77cb4c103f7"
-					(reference "C19")
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -5411,7 +5411,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-40_W15.24mm"
+		(property "Footprint" "Package_DIP:DIP-40_W15.24mm_Socket"
 			(at 76.2 69.85 0)
 			(hide yes)
 			(show_name no)
