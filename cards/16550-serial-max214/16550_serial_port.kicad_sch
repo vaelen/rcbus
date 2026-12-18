@@ -4295,6 +4295,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C84772"
+			(at 92.71 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f21cd972-3106-4598-bf7a-237607eef506")
 		)
@@ -4366,6 +4377,17 @@
 			)
 		)
 		(property "Description" "30V 0.2A Schottky barrier single diode, DO-35"
+			(at 81.28 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C3312828"
 			(at 81.28 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -4448,6 +4470,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 19.05 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C84772"
 			(at 19.05 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -4616,6 +4649,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C55250697"
+			(at 92.71 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "14"
 			(uuid "86c915eb-05c0-4b71-a732-bea610e5ecc4")
 		)
@@ -4722,6 +4766,17 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 130.81 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C22373837"
 			(at 130.81 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -4973,6 +5028,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C84772"
+			(at 101.6 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5bed00e7-4986-4ec5-80ae-69b237cd61ed")
 		)
@@ -5132,6 +5198,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C55250697"
+			(at 57.15 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "14"
 			(uuid "86c915eb-05c0-4b71-a732-bea610e5ecc2")
 		)
@@ -5238,6 +5315,17 @@
 			)
 		)
 		(property "Description" "Hex Inverter"
+			(at 76.2 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C55250697"
 			(at 76.2 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -5445,6 +5533,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C55250706"
+			(at 76.2 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "5"
 			(uuid "60d1a6d9-d221-4268-87d3-a53f9d6eed14")
 		)
@@ -5630,6 +5729,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 147.32 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C58592"
+			(at 147.32 24.13 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6042,6 +6152,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C27985187"
+			(at 132.08 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "b107bbc5-b6b0-4ff0-9836-e24fdb49e6ec")
 		)
@@ -6122,6 +6243,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C58595"
+			(at 134.62 54.61 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "50d38a2a-38bc-4d40-90aa-e795370a0f68")
 		)
@@ -6192,6 +6324,17 @@
 			)
 		)
 		(property "Description" "Hex Inverter"
+			(at 38.1 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C55250697"
 			(at 38.1 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -6309,6 +6452,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 139.7 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C58592"
+			(at 139.7 31.75 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6870,6 +7024,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C55250697"
+			(at 97.79 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "14"
 			(uuid "23a7ec63-51fe-4e95-8664-99b7ab0170d5")
 		)
@@ -7056,6 +7221,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 134.62 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C58595"
+			(at 134.62 57.15 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7302,6 +7478,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C55250697"
+			(at 57.15 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "14"
 			(uuid "86c915eb-05c0-4b71-a732-bea610e5ecc6")
 		)
@@ -7420,6 +7607,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C27985204"
+			(at 157.48 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0116dc4b-6d00-4b7f-9666-eaadc56f76d5")
 		)
@@ -7513,6 +7711,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C27985188"
+			(at 66.04 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "68961a68-6c74-4435-a8d8-99c9e2123068")
 		)
@@ -7586,6 +7795,17 @@
 			)
 		)
 		(property "Description" "Hex Inverter"
+			(at 76.2 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C55250697"
 			(at 76.2 172.72 0)
 			(hide yes)
 			(show_name no)

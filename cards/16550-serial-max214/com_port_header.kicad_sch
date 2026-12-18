@@ -747,6 +747,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C5665"
+			(at 81.28 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "8"
 			(uuid "aa761e63-31c6-4024-bf02-add5effe9e4a")
 		)

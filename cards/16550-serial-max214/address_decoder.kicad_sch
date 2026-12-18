@@ -1631,6 +1631,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C57436"
+			(at 40.64 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "434d4e6d-e47f-46bf-8a7d-aca6aaee6560")
 		)
@@ -2108,6 +2119,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C84772"
+			(at 87.63 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e2b50f65-d6aa-4f24-978b-e55a3f0aacd3")
 		)
@@ -2178,6 +2200,17 @@
 			)
 		)
 		(property "Description" "8-bit magnitude comparator"
+			(at 73.66 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C55250700"
 			(at 73.66 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -2875,6 +2908,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C57436"
+			(at 40.64 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3aea6186-4e36-442d-878e-c4e5d6841c5b")
 		)
@@ -2945,6 +2989,17 @@
 			)
 		)
 		(property "Description" "Generic connector, double row, 02x02, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 27.94 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C41417350"
 			(at 27.94 67.31 0)
 			(hide yes)
 			(show_name no)
